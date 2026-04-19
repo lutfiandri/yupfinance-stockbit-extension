@@ -1,0 +1,1 @@
+# yupfinance-stockbit-extension
